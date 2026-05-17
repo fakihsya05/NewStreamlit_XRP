@@ -19,6 +19,7 @@ SCENARIO_CONFIG = {
 
 st.set_page_config(page_title="Prediksi Harga XRP LSTM", layout="wide")
 st.title("Prediksi Harga Cryptocurrency XRP (LSTM)")
+st.caption("UNDUH DATASET DI GITHUB")
 st.caption("Pilih skenario split data sesuai model hasil training notebook: 90:10, 80:20, atau 70:30.")
 
 @st.cache_resource
